@@ -1,36 +1,12 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 78, Failures: 74, Errors: 0, Skipped: 0, Time elapsed: 2.497 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day4_test_TaskModel_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_TaskModel_File_Exists(SpringappApplicationTests.java:69)
-
-com.examly.springapp.SpringappApplicationTests.Day4_test_UserModel_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_UserModel_File_Exists(SpringappApplicationTests.java:75)
-
-com.examly.springapp.SpringappApplicationTests.Day4_test_TaskStatusLog_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_TaskStatusLog_File_Exists(SpringappApplicationTests.java:82)
-
-com.examly.springapp.SpringappApplicationTests.Day4_test_TaskAssignment_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_TaskAssignment_File_Exists(SpringappApplicationTests.java:88)
-
-com.examly.springapp.SpringappApplicationTests.Day4_test_Comment_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_Comment_File_Exists(SpringappApplicationTests.java:94)
-
-com.examly.springapp.SpringappApplicationTests.Day4_test_User_Has_Entity_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ User class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day4_test_User_Has_Entity_Annotation(SpringappApplicationTests.java:108)
-
-com.examly.springapp.SpringappApplicationTests.Day5_testTaskRepository_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+Tests run: 78, Failures: 68, Errors: 0, Skipped: 0, Time elapsed: 3.31 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day5_testTaskRepository_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day5_testTaskRepository_File_Exists(SpringappApplicationTests.java:120)
 
-com.examly.springapp.SpringappApplicationTests.Day5_testUserRepository_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day5_testUserRepository_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day5_testUserRepository_File_Exists(SpringappApplicationTests.java:126)
 
@@ -38,7 +14,7 @@ com.examly.springapp.SpringappApplicationTests.Day5_testTaskStatusLogRepository_
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day5_testTaskStatusLogRepository_File_Exists(SpringappApplicationTests.java:132)
 
-com.examly.springapp.SpringappApplicationTests.Day5_testTaskAssignmentRepository_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day5_testTaskAssignmentRepository_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day5_testTaskAssignmentRepository_File_Exists(SpringappApplicationTests.java:139)
 
@@ -50,7 +26,7 @@ com.examly.springapp.SpringappApplicationTests.Day5_test_UserRepo_Has_Repository
 org.opentest4j.AssertionFailedError: ❌ UserRepository class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day5_test_UserRepo_Has_Repository_Annotation(SpringappApplicationTests.java:166)
 
-com.examly.springapp.SpringappApplicationTests.Day5_test_TaskRepository_Has_Repository_Annotation  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day5_test_TaskRepository_Has_Repository_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ TaskRepository class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day5_test_TaskRepository_Has_Repository_Annotation(SpringappApplicationTests.java:190)
 
@@ -86,15 +62,15 @@ com.examly.springapp.SpringappApplicationTests.Day6_test_CommentController_File_
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_CommentController_File_Exists(SpringappApplicationTests.java:300)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_RestController_Annotation  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_RestController_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ TaskStatusLog class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_RestController_Annotation(SpringappApplicationTests.java:323)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_UserController_Has_RestController_Annotation  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_UserController_Has_RestController_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ UserController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_UserController_Has_RestController_Annotation(SpringappApplicationTests.java:343)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_PostMapping  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_PostMapping  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ TaskController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_PostMapping(SpringappApplicationTests.java:374)
 
@@ -110,15 +86,15 @@ com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_Dele
 org.opentest4j.AssertionFailedError: ❌ TaskController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_TaskController_Has_DeleteMapping(SpringappApplicationTests.java:451)
 
-com.examly.springapp.SpringappApplicationTests.Day6_testGetAllUsers_StatusNoCotent  Time elapsed: 0.056 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_testGetAllUsers_StatusNoCotent  Time elapsed: 0.06 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day6_testGetAllUsers_StatusNoCotent(SpringappApplicationTests.java:475)
 
-com.examly.springapp.SpringappApplicationTests.Day6_testGetTaskById_StatusNotFound  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_testGetTaskById_StatusNotFound  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Response content expected:<Task not found with id 123> but was:<>
 	at com.examly.springapp.SpringappApplicationTests.Day6_testGetTaskById_StatusNotFound(SpringappApplicationTests.java:487)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_TaskController_Has_RequestMapping  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_TaskController_Has_RequestMapping  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ TaskController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_TaskController_Has_RequestMapping(SpringappApplicationTests.java:516)
 
@@ -130,11 +106,11 @@ com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_Requ
 org.opentest4j.AssertionFailedError: ❌ UserController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_RequestMapping(SpringappApplicationTests.java:578)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_CommentController_Has_RequestMapping  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_CommentController_Has_RequestMapping  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ CommentController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_CommentController_Has_RequestMapping(SpringappApplicationTests.java:610)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_PathVariable  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_PathVariable  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ UserController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_PathVariable(SpringappApplicationTests.java:640)
 
@@ -146,15 +122,15 @@ com.examly.springapp.SpringappApplicationTests.Day7_test_TaskAssignment_Has_Requ
 org.opentest4j.AssertionFailedError: ❌ TaskAssignmentController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_TaskAssignment_Has_RequestMapping(SpringappApplicationTests.java:701)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_TaskService_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_TaskService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_TaskService_File_Exists(SpringappApplicationTests.java:716)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_UserService_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_UserService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_UserService_File_Exists(SpringappApplicationTests.java:723)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_TaskStatusLogService_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_TaskStatusLogService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_TaskStatusLogService_File_Exists(SpringappApplicationTests.java:730)
 
@@ -170,7 +146,7 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_TaskServiceImpl_File_Ex
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_TaskServiceImpl_File_Exists(SpringappApplicationTests.java:752)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists(SpringappApplicationTests.java:759)
 
@@ -178,15 +154,15 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_TaskStatusLogServiceImp
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_TaskStatusLogServiceImpl_File_Exists(SpringappApplicationTests.java:766)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_TaskAssignmentServiceImpl_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_TaskAssignmentServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_TaskAssignmentServiceImpl_File_Exists(SpringappApplicationTests.java:773)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists(SpringappApplicationTests.java:780)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testAddUser  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testAddUser  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testAddUser(SpringappApplicationTests.java:792)
 
@@ -202,7 +178,7 @@ com.examly.springapp.SpringappApplicationTests.Day8_testUpdateUser  Time elapsed
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testUpdateUser(SpringappApplicationTests.java:828)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPaginationPageNumberApplied  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPaginationPageNumberApplied  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPaginationPageNumberApplied(SpringappApplicationTests.java:842)
 
@@ -218,19 +194,19 @@ com.examly.springapp.SpringappApplicationTests.Day9_testPaginationTotalElementsE
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPaginationTotalElementsExists(SpringappApplicationTests.java:869)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPaginationTotalPagesExists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPaginationTotalPagesExists  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPaginationTotalPagesExists(SpringappApplicationTests.java:878)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testAddTask  Time elapsed: 0.032 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testAddTask  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddTask(SpringappApplicationTests.java:892)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllTasks  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllTasks  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllTasks(SpringappApplicationTests.java:905)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetTaskById  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetTaskById  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetTaskById(SpringappApplicationTests.java:918)
 
@@ -238,7 +214,7 @@ com.examly.springapp.SpringappApplicationTests.Day10_testUpdateTaskStatus  Time 
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateTaskStatus(SpringappApplicationTests.java:932)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetTasksByUser  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetTasksByUser  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetTasksByUser(SpringappApplicationTests.java:942)
 
@@ -246,15 +222,15 @@ com.examly.springapp.SpringappApplicationTests.Day10_testAddStatusLog  Time elap
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddStatusLog(SpringappApplicationTests.java:957)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllStatusLogs  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllStatusLogs  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllStatusLogs(SpringappApplicationTests.java:969)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetStatusLogById  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetStatusLogById  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetStatusLogById(SpringappApplicationTests.java:981)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetLogsByTask  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetLogsByTask  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetLogsByTask(SpringappApplicationTests.java:994)
 
@@ -270,19 +246,19 @@ com.examly.springapp.SpringappApplicationTests.Day12_testGetStatusLogsByOldStatu
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetStatusLogsByOldStatus_NotFound(SpringappApplicationTests.java:1046)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUserId_NotFound  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUserId_NotFound  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUserId_NotFound(SpringappApplicationTests.java:1058)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUser_Positive  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUser_Positive  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAssignmentsByUser_Positive(SpringappApplicationTests.java:1069)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetTasksByStatus_NotFound  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetTasksByStatus_NotFound  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Response content expected:<No tasks found with status: UNKNOWN_STATUS> but was:<>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetTasksByStatus_NotFound(SpringappApplicationTests.java:1081)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists(SpringappApplicationTests.java:1088)
 
