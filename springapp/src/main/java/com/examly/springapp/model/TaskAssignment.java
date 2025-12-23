@@ -1,7 +1,6 @@
 package com.examly.springapp.model;
 
 import java.time.LocalDateTime;
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -9,16 +8,14 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import lombok.Data;
 
 @Entity
 @Table(name = "task_assignments")
-@Data
 public class TaskAssignment {
     
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long assignmentId;
+    private Long id;
 
     @ManyToOne
     @JoinColumn(name = "task_id")
@@ -29,4 +26,45 @@ public class TaskAssignment {
     private User assignedTo;
 
     private LocalDateTime assignmentDate;
+
+    public TaskAssignment() {}
+
+    public TaskAssignment(Long id, Task task, User assignedTo, LocalDateTime assignmentDate) {
+        this.id = id;
+        this.task = task;
+        this.assignedTo = assignedTo;
+        this.assignmentDate = assignmentDate;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Task getTask() {
+        return task;
+    }
+
+    public void setTask(Task task) {
+        this.task = task;
+    }
+
+    public User getAssignedTo() {
+        return assignedTo;
+    }
+
+    public void setAssignedTo(User assignedTo) {
+        this.assignedTo = assignedTo;
+    }
+
+    public LocalDateTime getAssignmentDate() {
+        return assignmentDate;
+    }
+
+    public void setAssignmentDate(LocalDateTime assignmentDate) {
+        this.assignmentDate = assignmentDate;
+    }
 }

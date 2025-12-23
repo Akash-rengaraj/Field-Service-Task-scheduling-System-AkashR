@@ -8,5 +8,5 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface CommentRepository extends JpaRepository<Comment , Long>{
-    List<Comment> findByTask_TaskId(Long taskId);
+    List<Comment> findByTask_Id(Long taskId);
 }

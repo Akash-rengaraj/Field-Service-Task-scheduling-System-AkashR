@@ -1,5 +1,9 @@
 package com.examly.springapp.service;
 
-public class TaskAssignmentService {
-    
+import java.util.List;
+import com.examly.springapp.model.TaskAssignment;
+
+public interface TaskAssignmentService {
+    TaskAssignment addAssignment(TaskAssignment assignment);
+    List<TaskAssignment> getAssignmentsByUserId(Long userId);
 }

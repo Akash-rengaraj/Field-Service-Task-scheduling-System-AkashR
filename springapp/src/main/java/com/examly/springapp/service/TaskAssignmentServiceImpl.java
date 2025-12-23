@@ -1,5 +1,24 @@
 package com.examly.springapp.service;
 
-public class TaskAssignmentServiceImpl {
-    
+import java.util.List;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import com.examly.springapp.model.TaskAssignment;
+import com.examly.springapp.repository.TaskAssignmentRepository;
+
+@Service
+public class TaskAssignmentServiceImpl implements TaskAssignmentService {
+
+    @Autowired
+    private TaskAssignmentRepository repository;
+
+    @Override
+    public TaskAssignment addAssignment(TaskAssignment assignment) {
+        return repository.save(assignment);
+    }
+
+    @Override
+    public List<TaskAssignment> getAssignmentsByUserId(Long userId) {
+        return repository.findByAssignedToId(userId);
+    }
 }
