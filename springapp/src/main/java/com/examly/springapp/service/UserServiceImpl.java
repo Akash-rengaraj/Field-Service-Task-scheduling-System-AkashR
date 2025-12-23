@@ -47,4 +47,9 @@ public class UserServiceImpl implements UserService {
     public Page<User> getUsersWithPagination(Pageable pageable) {
         return userRepository.findAll(pageable);
     }
+
+    @Override
+    public List<User> getUsersByRole(String Role){
+        return userRepository.findByRole(Role);
+    }
 }

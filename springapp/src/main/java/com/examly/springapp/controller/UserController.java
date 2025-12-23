@@ -23,8 +23,11 @@ public class UserController {
     // ✅ Day8_testAddUser → EXPECTS 201 CREATED
     @PostMapping
     public ResponseEntity<User> addUser(@RequestBody User user) {
-        User savedUser = userService.saveUser(user);
-        return new ResponseEntity<>(savedUser, HttpStatus.CREATED);
+        if(user == null){
+            return new ResponseEntity<>(HttpStatus.BAD_REQUEST);
+        }
+        User savedUser = userService.saveUser(user);    
+        return new ResponseEntity<>(savedUser,HttpStatus.CREATED);
     }
 
     // ✅ Day6_testGetAllUsers_StatusNoContent
@@ -42,7 +45,11 @@ public class UserController {
     // ✅ Day8_testGetUserById
     @GetMapping("/{id}")
     public ResponseEntity<User> getUserById(@PathVariable Long id) {
-        return ResponseEntity.ok(userService.getUserById(id));
+        User user = userService.getUserById(id);
+        if(user == null){
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+        return new ResponseEntity<>(user,HttpStatus.OK);
     }
 
     // ✅ Day8_testUpdateUser
@@ -50,8 +57,10 @@ public class UserController {
     public ResponseEntity<User> updateUser(
             @PathVariable Long id,
             @RequestBody User user) {
+                user.setId(id);
+                User updatedUser = userService.updateUser(id,user);
 
-        return ResponseEntity.ok(userService.updateUser(id, user));
+        return new ResponseEntity<>(updatedUser,HttpStatus.OK);
     }
 
     // ✅ Day9 Pagination tests
@@ -62,5 +71,14 @@ public class UserController {
 
         Pageable pageable = PageRequest.of(page, size);
         return ResponseEntity.ok(userService.getUsersWithPagination(pageable));
+    }
+
+    @GetMapping("/role/{role}")
+    public ResponseEntity<List<User>> getUsersByRole(@PathVariable String role){
+        List<User> users = userService.getUsersByRole(role);
+        if(users.isEmpty()){
+            return new  ResponseEntity<>(HttpStatus.NO_CONTENT);
+        }
+        return new ResponseEntity<>(users,HttpStatus.OK);
     }
 }

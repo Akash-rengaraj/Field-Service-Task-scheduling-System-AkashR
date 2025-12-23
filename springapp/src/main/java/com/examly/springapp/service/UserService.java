@@ -18,4 +18,6 @@ public interface UserService {
     User updateUser(Long id, User user);
 
     Page<User> getUsersWithPagination(Pageable pageable);
+
+    List<User> getUsersByRole(String Role);
 }
