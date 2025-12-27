@@ -37,12 +37,11 @@ public class TaskController {
     }
 
     @GetMapping("/{taskId}")
-    public ResponseEntity<?> getTaskById(@PathVariable Long taskId) {
-        Optional<Task> task = taskService.findTaskById(taskId);
-        if (task.isPresent()) {
-            return new ResponseEntity<>(task.get(), HttpStatus.OK);
-        }
-        return new ResponseEntity<>("Task not found with id " + taskId, HttpStatus.NOT_FOUND);
+    public ResponseEntity<Task> getTaskById(@PathVariable Long taskId) {
+        Task task = taskService.findTaskById(taskId)
+                .orElseThrow(() -> new com.examly.springapp.exception.ResourceNotFoundException(
+                        "Task not found with id " + taskId));
+        return new ResponseEntity<>(task, HttpStatus.OK);
     }
 
     @PutMapping("/{taskId}")

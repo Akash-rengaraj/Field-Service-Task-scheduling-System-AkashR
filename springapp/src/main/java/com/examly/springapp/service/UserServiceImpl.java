@@ -28,7 +28,9 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User getUserById(Long id) {
-        return userRepository.findById(id).orElse(null);
+        return userRepository.findById(id)
+                .orElseThrow(() -> new com.examly.springapp.exception.ResourceNotFoundException(
+                        "User not found with id " + id));
     }
 
     @Override
@@ -49,7 +51,7 @@ public class UserServiceImpl implements UserService {
     }
 
     @Override
-    public List<User> getUsersByRole(String Role){
+    public List<User> getUsersByRole(String Role) {
         return userRepository.findByRole(Role);
     }
 }
